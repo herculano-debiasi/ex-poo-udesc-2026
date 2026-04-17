@@ -37,5 +37,8 @@ public class TestaAluno {
         System.out.println("Nota 2...: " + fulano.nota2);
         System.out.println("Nota 3...: " + fulano.nota3);
         System.out.println("Nota 4...: " + fulano.nota4);
+
+        double media = (fulano.nota1 + fulano.nota2 + fulano.nota3 + fulano.nota4) / 4.0;
+        System.out.println("Média....: " + media);
     }
 }
